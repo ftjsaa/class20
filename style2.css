@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero-section{
+width: 100%;
+height: 100vh;
+background: linear-gradient(rgba(80, 93, 151, 0.548), rgba(80, 93, 151, 0.548)), url(image.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+justify-content: center;
+align-items: center;
+}
+
+.content-area{
+    width: 600px;
+    height: 250px;
+    text-align: center;
+    color: white;
+    line-height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-area h2{
+    font-size: 36px;
+}
+
+.content-area p{
+    font-size: 18px;
+}
+
+.hero-btn{
+    padding: 10px 15px;
+    color: white;
+    background-color: brown;
+    border: none;
+    cursor: pointer;
+    margin-top: 30px;
+}
