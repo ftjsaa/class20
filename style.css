@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-box{
+    width: 600px;
+    height: 500px;
+    border: 2px solid;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+}
+
+.box1{
+    background-color: rgb(74, 121, 114);
+
+}
+
+.box2{
+    background-color: rgb(138, 90, 135);
+
+}
+
+.box3{
+    background-color: rgb(114, 139, 172);
+
+}
+
+.box4{
+    background-color: rgb(109, 96, 62);
+}
